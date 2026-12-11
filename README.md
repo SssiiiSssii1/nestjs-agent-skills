@@ -17,6 +17,10 @@ Each skill is a folder with a `SKILL.md` that holds its rules, plus `references/
 | `nestjs-data` | adding or changing persistence: `@nestjs/drizzle` and `@nestjs/typeorm`, migrations, safe updates, paging, transactions |
 | `nestjs-testing` | writing, running or fixing tests: unit, service and end-to-end tests, overriding providers and global guards, signing test users in |
 | `nestjs-production` | preparing for production: configuration, logs, observability with NestJS Observe, health checks, rate limiting, OpenAPI, shutdown, deployment |
+| `nestjs-architecture-decisions` | reasoning through significant NestJS architectural decisions: whether to add a layer, abstraction, module split, provider scope, platform adapter, CQRS or microservice boundary, or deviate from a convention |
+| `nestjs-safe-evolution` | evolving an existing NestJS app without unnecessary breaking changes: framework and package upgrades, breaking-change analysis, incremental migration, deprecation of released contracts |
+
+The last two skills are my own design notes from building with NestJS, not official NestJS skills: my recommendations, not NestJS rules, and they do not quote or interpret Kamil Mysliwiec's talks or interviews.
 
 Agents load a skill when its description matches the task, so there's nothing to invoke by hand.
 
